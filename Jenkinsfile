@@ -11,7 +11,6 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                
                 git branch: 'main', url: 'https://github.com/NIKHIL201872/Jenkins_Web_App.git'
             }
         }
@@ -44,13 +43,13 @@ pipeline {
 
         stage('Deploy to Tomcat') {
             steps {
-                bat 'copy target\\*.war "C:\Program Files\Apache Software Foundation\Tomcat 10.1\webapps"'
+                bat 'copy target\\*.war "C:\\Program Files\\Apache Software Foundation\\Tomcat 10.1\\webapps"'
             }
         }
 
         stage('Start Tomcat Server') {
             steps {
-                bat '"C:\Program Files\Apache Software Foundation\Tomcat 10.1\bin\startup.bat"'
+                bat '"C:\\Program Files\\Apache Software Foundation\\Tomcat 10.1\\bin\\startup.bat"'
             }
         }
 
